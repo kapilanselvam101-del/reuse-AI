@@ -1,0 +1,6 @@
+{
+  "name": "ReUse AI",
+  "description": "AI-enabled reuse and resale marketplace for pre-loved goods with smart listing analysis, eco-impact estimates, and seamless checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
